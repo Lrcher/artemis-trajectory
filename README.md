@@ -47,7 +47,7 @@ artemis-recreation/
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/yourusername/artemis-recreation.git
+git clone https://github.com/Lrcher/artemis-recreation.git
 cd artemis-recreation
 ```
 
@@ -150,5 +150,3 @@ This project was developed as an internship assignment. Pull requests and sugges
 
 MIT License – see `LICENSE` file for details.
 ```
-
-Make sure to replace `yourusername` with your actual GitHub username. You can also add a `requirements.txt` file listing `numpy`, `scipy`, `matplotlib`, `spiceypy`, `plotly`, and `pyshtools` if needed. Let me know if you want the content for `requirements.txt` as well.
